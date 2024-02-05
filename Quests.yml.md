@@ -1,4 +1,4 @@
-Describtion:
+### Description:
 ```yml
 [the internal id of the quest]:
   friendlyName: [String; the  name shown in menus and messages]
@@ -18,7 +18,7 @@ Describtion:
 ```
 
 
-Example:
+### Example:
 ```yml
 combat1:
   friendlyName: Zombie Slayer
