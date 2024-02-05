@@ -1,0 +1,1 @@
+[Quests.yml](https://github.com/FrinshHD/AnturniaQuests/wiki/quests)
