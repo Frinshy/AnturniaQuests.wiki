@@ -1,3 +1,4 @@
+### Example
 ```yml
 database:
   type: sqlite #mysql or sqlite is supported
