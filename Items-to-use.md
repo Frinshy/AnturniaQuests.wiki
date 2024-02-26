@@ -1,4 +1,4 @@
-A list of Items / Materials you can use in the config:
+A list of items / materials you can use in the config:
 
 ```
 - ACACIA_BOAT
