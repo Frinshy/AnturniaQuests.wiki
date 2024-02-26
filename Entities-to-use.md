@@ -1,4 +1,4 @@
-A list of Entities you can use:
+A list of entities / mobs you can use:
 ```
 - ALLAY
 - AREA_EFFECT_CLOUD
