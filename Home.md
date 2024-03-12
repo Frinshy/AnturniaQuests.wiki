@@ -1,1 +1,1 @@
-# We moved here: https://logic-wiki.frinshy.me/home.html
+# We moved here: https://logic-wiki.frinshy.me/anturniaquests
