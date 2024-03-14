@@ -1,1 +1,1 @@
-# We moved here: https://logic-wiki.frinshy.me/anturniaquests
+# We moved here: https://frinshhd.github.io/LogicLuminiWiki/
